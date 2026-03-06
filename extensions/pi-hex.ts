@@ -8,7 +8,7 @@
  * Carmack: binary is the ground truth. Learn to read it.
  */
 import type { ExtensionAPI } from "@mariozechner/pi-coding-agent";
-import { readFileSync, statSync, existsSync } from "node:fs";
+import { statSync, existsSync, openSync, readSync, closeSync } from "node:fs";
 import { resolve, extname } from "node:path";
 
 const RST = "\x1b[0m", B = "\x1b[1m", D = "\x1b[2m";
@@ -135,9 +135,9 @@ export default function piHex(pi: ExtensionAPI) {
       const stat = statSync(filePath);
       const readSize = Math.min(stat.size, 1024 * 1024); // Max 1MB
       const buf = Buffer.alloc(readSize);
-      const fd = require("node:fs").openSync(filePath, "r");
-      require("node:fs").readSync(fd, buf, 0, readSize, 0);
-      require("node:fs").closeSync(fd);
+      const fd = openSync(filePath, "r");
+      readSync(fd, buf, 0, readSize, 0);
+      closeSync(fd);
 
       if (flags.includes("--info")) {
         const magic = detectMagic(buf);
