@@ -2,9 +2,26 @@
   "name": "@artale/pi-hex",
   "version": "1.0.1",
   "description": "Hex viewer, binary inspector, magic byte detection, string extraction.",
-  "keywords": ["pi-package", "pi-extension", "hex", "binary", "viewer", "inspector"],
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "hex",
+    "binary",
+    "viewer",
+    "inspector"
+  ],
   "license": "MIT",
   "author": "artale",
-  "repository": { "type": "git", "url": "https://github.com/arosstale/pi-hex.git" },
-  "extensions": ["extensions/pi-hex.ts"]
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arosstale/pi-hex.git"
+  },
+  "extensions": [
+    "extensions/pi-hex.ts"
+  ],
+  "pi": {
+    "commands": [
+      "hex"
+    ]
+  }
 }
