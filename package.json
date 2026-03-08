@@ -1,6 +1,6 @@
 {
   "name": "@artale/pi-hex",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Hex viewer, binary inspector, magic byte detection, string extraction.",
   "keywords": [
     "pi-package",

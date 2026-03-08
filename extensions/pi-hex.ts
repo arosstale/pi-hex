@@ -119,7 +119,7 @@ function extractStrings(buf: Buffer, minLen = 4): string[] {
 export default function piHex(pi: ExtensionAPI) {
   pi.registerCommand("hex", {
     description: "Hex viewer. /hex file [offset] [length] | /hex file --strings | /hex file --info",
-    execute: async (ctx, args) => {
+    handler: async (args, ctx) => {
       const parts = args.trim().split(/\s+/);
       const flags = parts.filter(p => p.startsWith("--"));
       const clean = parts.filter(p => !p.startsWith("--"));

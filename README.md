@@ -1,11 +1,8 @@
-# pi-hex
+# @artale/pi-hex
 
-Hex viewer, binary inspector, magic byte detection, string extraction. A pi-coding-agent extension.
+Hex viewer, binary inspector, magic byte detection, string extraction.
 
 ## Install
-
 ```bash
-npm i -g @artale/pi-hex
+npm install -g @artale/pi-hex
 ```
-
-Add to `~/.pi/agent/settings.json` packages array: `"npm:@artale/pi-hex"`
