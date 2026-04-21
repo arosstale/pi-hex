@@ -14,7 +14,7 @@
   "author": "artale",
   "repository": {
     "type": "git",
-    "url": "https://github.com/arosstale/pi-hex.git"
+    "url": "https://github.com/artale93/pi-hex.git"
   },
   "extensions": [
     "extensions/pi-hex.ts"
