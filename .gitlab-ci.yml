@@ -1,0 +1,8 @@
+image: node:22-alpine
+stages:
+  - validate
+validate:
+  stage: validate
+  script:
+    - echo "Package: $(node -p "require('./package.json').name") v$(node -p "require('./package.json').version")"
+    - if [ -f tsconfig.json ]; then npm ci --ignore-scripts 2>/dev/null || npm install --ignore-scripts; npx tsc --noEmit; fi
