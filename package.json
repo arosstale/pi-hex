@@ -1,7 +1,7 @@
 {
   "name": "@artale/pi-hex",
   "version": "1.1.2",
-  "description": "Hex viewer, binary inspector, magic byte detection, string extraction.",
+  "description": "Carmack: binary is the ground truth. Learn to read it.",
   "keywords": [
     "pi-package",
     "pi-extension",
