@@ -14,14 +14,35 @@
   "author": "artale",
   "repository": {
     "type": "git",
-    "url": "https://github.com/artale93/pi-hex.git"
+    "url": "git+https://gitlab.com/artale93/gh-repo.git",
+    "directory": "packages/pi-hex"
   },
   "extensions": [
     "extensions/pi-hex.ts"
   ],
+  "scripts": {
+    "test": "pi -ne --no-tools -e \"extensions/pi-hex.ts\" -p \"reply with one word: loaded\"",
+    "build": "echo \"build ok\""
+  },
   "pi": {
-    "commands": [
-      "hex"
+    "extensions": [
+      "./extensions/pi-hex.ts"
     ]
-  }
+  },
+  "homepage": "https://gitlab.com/artale93/gh-repo/-/tree/master/packages/pi-hex",
+  "bugs": {
+    "url": "https://gitlab.com/artale93/gh-repo/-/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.0.0"
+  },
+  "files": [
+    "README.md",
+    "extensions/**/*",
+    "src/**/*",
+    "policy/**/*"
+  ]
 }
